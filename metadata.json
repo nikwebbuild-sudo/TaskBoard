@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of TaskBoard Sticky Notes",
+  "description": "A web application to manage tasks in a sticky note format. Add tasks through a simple form and view them on a dashboard. Data is saved locally in your browser, simulating a database like Google Sheets.",
+  "requestFramePermissions": []
+}
